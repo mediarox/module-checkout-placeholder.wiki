@@ -1,0 +1,1 @@
+We have briefly tested the interaction with Hyvä 1.1.8 or the Hyvä Checkout on 29.11.2021. If you use the Luma checkout as default, everything works fine. The Hyvä Checkout itself already brings placeholders in its own logic, which are not influenced by this module after a visual check. 
