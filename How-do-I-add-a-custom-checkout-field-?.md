@@ -1,4 +1,4 @@
-# Version < 0.3.1
+# Version < 0.4.0
 
 You can add your own fields through any di.xml.
 
@@ -25,7 +25,7 @@ This specification finds all fields (within the $jsLayout) that have the followi
 */container_id/relative/path/to/custom_field
 ```
 
-# Version > upcoming release
+# Version >= 0.4.0
 
 You no longer need to add fields via di.xml. All fields added to the checkout layout configuration and
 containing a label are recognized by default. Fields that are not part of a component/are inserted by layout instruction (rendered by template) are not recognized for now.
